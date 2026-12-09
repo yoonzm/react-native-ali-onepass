@@ -1,3 +1,10 @@
+> [!WARNING]
+> **不再维护 / Unmaintained**
+>
+> 本仓库已归档，不再维护，不再接受新的 Issue 或 Pull Request。如有需要请自行 Fork。
+>
+> This repository has been archived and is no longer maintained. No new issues or pull requests will be accepted. Please fork it if needed.
+
 
 # react-native-ali-onepass
 
